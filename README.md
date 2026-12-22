@@ -1,6 +1,6 @@
 # cnn-animals10-OGANDAGA-SHAWN
 Animals-10 : CNN entraîné de zéro vs transfert d’apprentissage
-Devoir de Master IA (cohorte de mars) — Shawn Ogandaga.
+Devoir de Master IA (cohorte de mars) — Shawn OGANDAGA.
 1. Objectif
 Comparer un CNN entraîné de zéro et un ResNet-18 préentraîné sur les dix classes d’Animals-10 : convergence, performances par classe et coût d’entraînement.
 2. Environnement et versions
