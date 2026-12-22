@@ -1,0 +1,1 @@
+{"experience": "B1", "famille": "resnet18", "optimiseur": "SGD", "lr": 0.01, "batch_size": 64, "parametres_entrainables": 8398858, "meilleure_epoque": 8, "val_f1": 0.9629503731428022, "duree_min": 19.5}

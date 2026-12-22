@@ -1,0 +1,5 @@
+experience,famille,optimiseur,lr,batch_size,parametres_entrainables,meilleure_epoque,val_f1,duree_min
+A1,cnn,SGD,0.05,64,391466,3,0.42567858300526706,12.8
+A2,cnn,Adam,0.001,64,391466,10,0.6005816765891556,21.0
+B1,resnet18,SGD,0.01,64,8398858,8,0.9629503731428022,19.5
+B2,resnet18,Adam,0.0001,64,8398858,7,0.9604806283319872,19.4

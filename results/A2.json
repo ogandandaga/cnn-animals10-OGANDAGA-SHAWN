@@ -1,0 +1,1 @@
+{"experience": "A2", "famille": "cnn", "optimiseur": "Adam", "lr": 0.001, "batch_size": 64, "parametres_entrainables": 391466, "meilleure_epoque": 10, "val_f1": 0.6005816765891556, "duree_min": 21.0}

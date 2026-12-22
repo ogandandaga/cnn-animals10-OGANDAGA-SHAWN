@@ -1,0 +1,1 @@
+{"experience": "A1", "famille": "cnn", "optimiseur": "SGD", "lr": 0.05, "batch_size": 64, "parametres_entrainables": 391466, "meilleure_epoque": 3, "val_f1": 0.42567858300526706, "duree_min": 12.8}
