@@ -31,8 +31,10 @@ B1	ResNet-18 IMAGENET1K_V1 (layer4 et tête entraînées)	SGD, momentum 0,9
 B2	ResNet-18 IMAGENET1K_V1	Adam
 
 Un essai déjà terminé est rechargé et non relancé. Pour repartir de zéro, supprimer results/ et checkpoints/.
+
 7. Méthode de sélection
 Le meilleur checkpoint de chaque essai est celui dont le F1 macro de validation est le plus élevé. La meilleure configuration de chaque famille est choisie avec ce même critère. Le test n’est utilisé qu’à la fin.
+
 8. Rechargement et évaluation
 La section 7 du notebook recharge les deux checkpoints retenus et les évalue sur le test. Pour recharger un modèle à la main, après avoir exécuté les sections 1 à 4 :
 ckpt = torch.load(CKPT_DIR / 'B2.pt', map_location=device)  # A1, A2, B1 ou B2
@@ -41,14 +43,18 @@ model.load_state_dict(ckpt['state_dict'])
 model.to(device).eval()
 print(run_epoch(model, make_loader(eval_full, val_idx)))
 Les checkpoints restent locaux : la section 6 les régénère.
+
 9. Résultats
 À générer après l’exécution.
+
 10. Analyse
 À rédiger à partir des résultats : convergence, effet de l’optimiseur, surapprentissage, classes difficiles, coût, écart validation-test.
+
 11. Limites et pistes d’amélioration
     • Une seule graine : la variabilité n’est pas mesurée. Piste : répéter avec plusieurs graines.
     • Recherche du learning rate limitée à deux valeurs sur un sous-ensemble. Piste : grille plus large.
     • Quasi-doublons non détectés. Piste : hachage perceptuel.
     • 10 époques au maximum et fine-tuning limité à layer4. Piste : dégel progressif.
+
 Vidéo
 Lien : à ajouter
